@@ -1,8 +1,7 @@
-# Build artifacts
+
 *.o
 *.a
 build/
 demo
 
-# macOS
 .DS_Store
